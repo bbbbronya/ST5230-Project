@@ -8,7 +8,7 @@ import sys
 from openai import OpenAI
 from dotenv import load_dotenv
 
-load_dotenv(os.path.join(os.path.dirname(__file__), "..", ".env"))
+load_dotenv(os.path.join(os.path.dirname(__file__), "..", "..", ".env"))
 
 client = OpenAI(
     api_key=os.environ["OPENROUTER_API_KEY"],
